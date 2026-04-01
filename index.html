@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Subvenciones 2026 | Tu Éxito Financiado</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --azul-profundo: #1a365d;
+            --azul-degradado: linear-gradient(135deg, #1a365d 0%, #2a5298 100%);
+            --turquesa: #4fd1c5;
+            --dorado: #d4af37;
+            --dorado-brillante: #f9e27d;
+            --blanco: #ffffff;
+            --gris-suave: #f7fafc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--gris-suave);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background: var(--azul-degradado);
+            color: var(--blanco);
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--dorado);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::after {
+            content: "";
+            position: absolute;
+            bottom: -50px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: var(--gris-suave);
+            transform: skewY(-2deg);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h1 span {
+            color: var(--turquesa);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        /* Main Content */
+        .main-layout {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: -60px;
+            padding: 0 20px 60px;
+        }
+
+        /* Formulario Card */
+        .form-card {
+            background: var(--blanco);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            flex: 1;
+            min-width: 350px;
+            border-top: 8px solid var(--dorado);
+        }
+
+        .form-card h3 {
+            color: var(--azul-profundo);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #555;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        input:focus {
+            border-color: var(--turquesa);
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: var(--dorado);
+            color: var(--azul-profundo);
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+        }
+
+        .btn-submit:hover {
+            background: var(--dorado-brillante);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Info Section */
+        .info-content {
+            flex: 1.5;
+            min-width: 350px;
+            padding-top: 80px;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+        }
+
+        .benefit-icon {
+            background: var(--turquesa);
+            color: var(--azul-profundo);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .benefit-text h4 {
+            color: var(--azul-profundo);
+            margin-bottom: 5px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #eee;
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .main-layout { flex-direction: column; }
+            .info-content { padding-top: 20px; order: 2; }
+            .form-card { order: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Consigue el Capital que tu Empresa <span>Merece</span></h1>
+            <p class="subtitle">Descarga gratis nuestra <strong>Guía Exclusiva 2026</strong> y descubre cómo gestionamos tus subvenciones de principio a fin sin que pierdas tiempo en burocracia.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="main-layout">
+            <div class="info-content">
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                    <div class="benefit-text">
+                        <h4>Mapa de Ayudas Vigentes</h4>
+                        <p>Analizamos los fondos NextGen, subvenciones autonómicas y estatales disponibles para este trimestre.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-check-double"></i></div>
+                    <div class="benefit-text">
+                        <h4>Gestión 360º</h4>
+                        <p>Desde la solicitud hasta la justificación final. Tú te centras en tu negocio, nosotros en el dinero.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div class="benefit-text">
+                        <h4>Éxito Garantizado</h4>
+                        <p>Filtramos las opciones con mayor probabilidad de aprobación para no hacerte perder el tiempo.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <h3>Descarga la Guía PDF</h3>
+                <p style="margin-bottom: 20px; color: #666; font-size: 0.9rem;">Introduce tus datos y recibe el documento en tu email al instante.</p>
+                
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="empresa">Nombre de tu Empresa</label>
+                        <input type="text" id="empresa" name="empresa" placeholder="Tu Negocio S.L." required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Corporativo</label>
+                        <input type="email" id="email" name="email" placeholder="juan@empresa.com" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">Enviar y Descargar Guía</button>
+                    
+                    <p style="font-size: 0.7rem; color: #999; margin-top: 15px; text-align: center;">
+                        <i class="fas fa-lock"></i> Tus datos están protegidos por la RGPD.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Tu Empresa de Gestión de Subvenciones. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
